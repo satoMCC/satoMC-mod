@@ -1,1 +1,18 @@
-
+{
+  "schemaVersion": 1,
+  "id": "satomc",
+  "version": "1.0.0",
+  "name": "satoMC Mod",
+  "description": "Adds satoMC as an NPC.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.satomc.SatoMC"],
+    "client": ["com.satomc.SatoMCClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
